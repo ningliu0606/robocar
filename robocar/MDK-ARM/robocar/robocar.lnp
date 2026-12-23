@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"robocar\startup_stm32f103xb.o"
+"robocar\pwm.o"
+"robocar\main.o"
+"robocar\gpio.o"
+"robocar\tim.o"
+"robocar\usart.o"
+"robocar\stm32f1xx_it.o"
+"robocar\stm32f1xx_hal_msp.o"
+"robocar\stm32f1xx_hal_gpio_ex.o"
+"robocar\stm32f1xx_hal_tim.o"
+"robocar\stm32f1xx_hal_tim_ex.o"
+"robocar\stm32f1xx_hal.o"
+"robocar\stm32f1xx_hal_rcc.o"
+"robocar\stm32f1xx_hal_rcc_ex.o"
+"robocar\stm32f1xx_hal_gpio.o"
+"robocar\stm32f1xx_hal_dma.o"
+"robocar\stm32f1xx_hal_cortex.o"
+"robocar\stm32f1xx_hal_pwr.o"
+"robocar\stm32f1xx_hal_flash.o"
+"robocar\stm32f1xx_hal_flash_ex.o"
+"robocar\stm32f1xx_hal_exti.o"
+"robocar\stm32f1xx_hal_uart.o"
+"robocar\system_stm32f1xx.o"
+--strict --scatter "robocar\robocar.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "robocar.map" -o robocar\robocar.axf
